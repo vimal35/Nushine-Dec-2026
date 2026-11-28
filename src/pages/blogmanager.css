@@ -1,0 +1,403 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+
+
+.blog-view-link {
+  color: #042D63 !important;
+  text-decoration: none;
+}
+
+.blog-view-link:hover {
+  color: #021F45 !important;
+}
+.manager-wrap {
+  background: #F5F9FF;
+  min-height: 100vh;
+  padding: 110px 24px 30px;
+  font-family: "Poppins", sans-serif;
+  color: #0F2440;
+}
+
+.manager-header {
+  text-align: center;
+  margin-bottom: 22px;
+  background: linear-gradient(135deg, #042D63, #083A7A);
+  color: #fff;
+  border-radius: 20px;
+  padding: 28px 20px;
+}
+
+.manager-header h1 {
+  margin: 0;
+  font-weight: 800;
+  font-size: 26px;
+}
+
+.manager-header h1 span {
+  color: #7ED6FF;
+}
+
+.manager-header p {
+  margin: 8px 0 0;
+  color: rgba(255,255,255,.75);
+  font-size: 14px;
+}
+
+.manager-top-btns {
+  margin-top: 16px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.seed-btn {
+  background: #02A3FD;
+  color: #fff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.seed-btn:hover {
+  background: #7ED6FF;
+  color: #042D63;
+}
+
+/* UPDATED: View Blog button text color */
+.manager-header .manager-top-btns .view-btn {
+  background: #fff;
+  color: #042D63 !important;
+  padding: 11px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.manager-header .manager-top-btns .view-btn:hover {
+  color: #042D63 !important;
+}
+
+.error-message {
+  background: #FFEDED;
+  border: 1px solid #FFB3B3;
+  color: #B42318;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin: 14px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.success-message {
+  background: #E6F7EE;
+  border: 1px solid #7ED6A0;
+  color: #14743A;
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin: 14px 0;
+}
+
+.manager-form {
+  background: #fff;
+  border: 1.5px solid #D9E8FA;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 14px 34px rgba(4,45,99,.08);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr .9fr;
+  gap: 18px;
+}
+
+.form-card,
+.seo-card {
+  background: #fff;
+  border: 1px solid #D9E8FA;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.form-card h3,
+.seo-card h3 {
+  color: #042D63;
+  margin: 0 0 12px;
+  border-bottom: 1px solid #EAF3FF;
+  padding-bottom: 8px;
+  font-size: 16px;
+}
+
+.manager-wrap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #33475F;
+  margin-top: 10px;
+  display: block;
+}
+
+.manager-wrap input,
+.manager-wrap textarea,
+.manager-wrap select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #C9DDF5;
+  border-radius: 10px;
+  margin-top: 6px;
+  outline: none;
+  font-family: inherit;
+  font-size: 14px;
+  background: #F5F9FF;
+}
+
+.manager-wrap input:focus,
+.manager-wrap textarea:focus {
+  border-color: #02A3FD;
+  box-shadow: 0 0 0 3px rgba(2,163,253,.14);
+  background: #fff;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.manager-wrap small {
+  color: #8AA0BE;
+  font-size: 12px;
+}
+
+.preview-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 1px solid #D9E8FA;
+}
+
+/* Featured Checkbox Alignment */
+.check {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+
+  width: fit-content !important;
+  max-width: 100% !important;
+
+  margin: 12px 0 0 auto !important;
+  padding: 10px 14px !important;
+
+  background: #f8faff !important;
+  border: 1px solid #dbe7f5 !important;
+  border-radius: 10px !important;
+
+  color: #334155 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1.4 !important;
+
+  cursor: pointer;
+}
+
+/* Checkbox Styling */
+.check input[type="checkbox"] {
+  width: 17px !important;
+  height: 17px !important;
+  min-width: 17px !important;
+
+  margin: 0 !important;
+  accent-color: #042D63;
+
+  cursor: pointer;
+}
+
+/* Featured Text */
+.check span {
+  display: inline-block;
+  color: #334155;
+  font-weight: 600;
+}
+
+.seo-card {
+  margin-top: 18px;
+  background: #F5F9FF;
+}
+
+.seo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.full {
+  grid-column: 1/-1;
+}
+
+.count {
+  font-size: 11px;
+  color: #8AA0BE;
+  float: right;
+}
+
+.seo-preview {
+  margin-top: 14px;
+  background: #fff;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1.5px dashed #02A3FD;
+}
+
+.g-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 8px;
+}
+
+.g-title {
+  color: #1A0DAF;
+  font-size: 16px;
+}
+
+.g-url {
+  color: #006621;
+  font-size: 12px;
+}
+
+.g-desc {
+  color: #545454;
+  font-size: 13px;
+}
+
+.submit-btn {
+  margin-top: 18px;
+  background: linear-gradient(135deg,#042D63,#02A3FD);
+  color: #fff;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  flex: 1;
+}
+
+.submit-btn.cancel {
+  background: #fff;
+  color: #042D63;
+  border: 1.5px solid #042D63;
+  flex: 0 1 auto;
+}
+
+.blogs-table {
+  margin-top: 22px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1.5px solid #D9E8FA;
+  overflow-x: auto;
+}
+
+.blogs-table h3 {
+  margin: 0 0 12px;
+  color: #042D63;
+}
+
+.table-search {
+  padding: 11px 14px;
+  width: 100%;
+  max-width: 380px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+}
+
+.blogs-table table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 820px;
+}
+
+.blogs-table th {
+  background: #042D63;
+  color: #fff;
+  padding: 11px;
+  text-align: left;
+  font-size: 12px;
+}
+
+.blogs-table td {
+  padding: 11px;
+  border-bottom: 1px solid #EAF3FF;
+  font-size: 13px;
+  vertical-align: top;
+}
+
+.blogs-table img {
+  width: 62px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #EAF3FF;
+}
+
+.badge {
+  background: #042D63;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 100px;
+  font-size: 11px;
+}
+
+.row-btns {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.row-btns button,
+.row-btns a {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid #C9DDF5;
+  background: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #042D63;
+  font-family: inherit;
+}
+
+/* UPDATED: Only Edit button text color */
+.blogs-table .row-btns button.edit-action-btn {
+  color: #042D63 !important;
+}
+
+.row-btns .del {
+  background: #C0392B;
+  color: #fff;
+  border-color: #C0392B;
+}
+
+@media (max-width: 900px) {
+  .manager-wrap {
+    padding: 100px 14px 20px;
+  }
+
+  .form-grid,
+  .seo-grid,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .submit-btn {
+    width: 100%;
+  }
+}

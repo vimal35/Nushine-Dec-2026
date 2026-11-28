@@ -1,0 +1,35 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;   /* stops the side gap from horizontal overflow */
+  background: #031a4a;  /* match your footer's dark blue so no white shows */
+}
+
+#root,
+#app,
+.App {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Make header and footer full width */
+header,
+footer,
+.footer {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
