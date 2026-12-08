@@ -67,7 +67,7 @@ const Clients = () => {
       : clients.filter((client) => client.category === activeFilter);
 
   useEffect(() => {
-    document.title = "Our Prestigious & Valuable Clients | Shine Elevators";
+    document.title = "Our Prestigious & Valuable Clients | Nushine Elevators";
     window.scrollTo(0, 0);
   }, []);
 
@@ -330,7 +330,7 @@ const Clients = () => {
             </p>
 
             <p className="clients-hero-desc">
-              Shine Elevators is proud to power vertical mobility for leading
+              Nushine Elevators is proud to power vertical mobility for leading
               hospitals, residential communities, commercial complexes and
               industrial facilities. Every installation reflects our
               safety-first approach with ARD in all lifts, 98% on-time handover
@@ -451,150 +451,7 @@ const Clients = () => {
       
 
       {/* SOUTH INDIA FOOTPRINT */}
-      <section className="clients-footprint">
-        <div className="clients-container">
-          <div className="footprint-header">
-            <span className="section-tag">Pan South India Presence</span>
-
-            <h2>Our Footprint</h2>
-
-            <p>
-              From Chennai to Coimbatore, Trichy to Madurai, our expanding
-              South India presence helps us deliver dependable elevator
-              installation and ongoing service support.
-            </p>
-          </div>
-
-          <div className="footprint-grid">
-            <div className="footprint-map-wrap">
-              <div className="map-heading">
-                <span className="map-live-dot"></span>
-                <span>Our Service Locations</span>
-              </div>
-
-              <div className="south-map">
-                <svg
-                  className="south-map-svg"
-                  viewBox="0 0 800 700"
-                  role="img"
-                  aria-label="Illustrative South India map showing Shine Elevators locations"
-                >
-                  <defs>
-                    <linearGradient id="landGradient" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stopColor="#EAF3FF" />
-                      <stop offset="100%" stopColor="#D5E6FA" />
-                    </linearGradient>
-                    <pattern
-                      id="mapGrid"
-                      width="40"
-                      height="40"
-                      patternUnits="userSpaceOnUse"
-                    >
-                      <path
-                        d="M 40 0 L 0 0 0 40"
-                        fill="none"
-                        stroke="#AFC8E6"
-                        strokeWidth="0.8"
-                        opacity="0.35"
-                      />
-                    </pattern>
-                  </defs>
-
-                  <rect
-                    x="0"
-                    y="0"
-                    width="800"
-                    height="700"
-                    fill="url(#mapGrid)"
-                  />
-
-                  {/* Illustrative South India land silhouette */}
-                  <path
-                    className="map-land"
-                    d="M250 38
-                       L350 30 440 55 520 72 590 105 630 150
-                       660 205 680 265 665 320 650 365
-                       630 410 610 460 580 510 555 560
-                       520 610 480 660 450 690 420 655
-                       395 610 370 570 340 525 315 480
-                       285 440 260 395 230 355 205 310
-                       190 260 180 210 190 160 210 110 Z"
-                  />
-
-                  <path
-                    className="map-state-line"
-                    d="M210 210 L330 240 470 225 610 250
-                       M230 355 L370 345 510 360 650 365
-                       M285 440 L420 430 580 455
-                       M350 30 L360 160 370 260 370 345
-                       M470 225 L480 360 450 500 420 655"
-                  />
-
-                  <text x="430" y="160" className="map-region-label">
-                    ANDHRA PRADESH
-                  </text>
-                  <text x="460" y="320" className="map-region-label">
-                    TAMIL NADU
-                  </text>
-                  <text x="285" y="320" className="map-region-label">
-                    KERALA
-                  </text>
-                  <text x="300" y="180" className="map-region-label">
-                    KARNATAKA
-                  </text>
-                </svg>
-
-                {footprintCities.map((city) => (
-                  <div
-                    key={city.name}
-                    className="map-pin"
-                    style={getPinPosition(city)}
-                    title={city.name}
-                    aria-label={city.name}
-                  >
-                    <span className="map-pin-dot"></span>
-                    <span className="map-pin-label">{city.name}</span>
-                  </div>
-                ))}
-
-                <div className="map-scale-note">
-                  <span className="map-scale-line"></span>
-                  South India coverage
-                </div>
-              </div>
-
-              <div className="map-footer">
-                <span>
-                  <i className="map-legend-dot"></i>
-                  Listed service locations
-                </span>
-                <span>{footprintCities.length} Locations</span>
-              </div>
-            </div>
-
-            <div className="footprint-cities">
-              <div className="cities-heading">
-                <span className="section-tag">Where We Work</span>
-                <h3>Our Service Locations</h3>
-                <p>Connecting businesses and communities across the region.</p>
-              </div>
-
-              <div className="cities-list">
-                {footprintCities.map((city) => (
-                  <div key={city.name} className="city-item">
-                    <span className="city-tick">✓</span>
-                    <span>{city.name}</span>
-                  </div>
-                ))}
-              </div>
-
-              <a href="/contact" className="footprint-cta">
-                Become Our Next Client <span>→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* FLOATING TESTIMONIAL REEL */}
       {showTestimonial && (
@@ -631,7 +488,7 @@ const Clients = () => {
               controls
               onPlay={() => setVideoPlaying(true)}
               onPause={() => setVideoPlaying(false)}
-              aria-label="Shine Elevators client testimonial"
+              aria-label="Nushine Elevators client testimonial"
             >
               Your browser does not support the video element.
             </video>
@@ -642,7 +499,7 @@ const Clients = () => {
           </div>
 
           <div className="testimonial-reel-bottom">
-            <span>SHINE ELEVATORS</span>
+            <span>Nushine Elevators</span>
             <span>Trusted. Safe. Reliable.</span>
           </div>
         </aside>

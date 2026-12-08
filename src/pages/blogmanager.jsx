@@ -15,7 +15,7 @@ const initial = {
   tags: "",
   image: null,
   imageAlt: "",
-  author: "Shine Elevators",
+  author: "Nushine Elevators",
   seo: {
     metaTitle: "",
     metaDescription: "",
@@ -35,17 +35,17 @@ const initial = {
 
 const SEED = [
   {
-    title: "Why ARD is Mandatory in Every Lift - Shine Elevators Safety-First Approach",
+    title: "Why ARD is Mandatory in Every Lift - Nushine Elevators Safety-First Approach",
     slug: "why-ard-mandatory-every-lift-safety",
     excerpt: "Power-cut stuck? ARD saves lives. Why Shine installs ARD in all 500+ lifts.",
-    content: "<p>Shine Elevators Chennai - 22+ years, 500+ installs, 350+ AMC. ARD in all lifts - Home, Hospital, Capsule, Hydraulic, Goods.</p><h2>What is ARD?</h2><p>Moves lift to nearest floor on power cut.</p>",
+    content: "<p>Nushine Elevators Chennai - 22+ years, 500+ installs, 350+ AMC. ARD in all lifts - Home, Hospital, Capsule, Hydraulic, Goods.</p><h2>What is ARD?</h2><p>Moves lift to nearest floor on power cut.</p>",
     category: "Safety Tips",
     tags: "ARD, Lift Safety, Chennai",
     image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "ARD lift safety Chennai",
-    author: "Shine Elevators",
+    author: "Nushine Elevators",
     seo: {
-      metaTitle: "Why ARD is Mandatory in Every Lift | Shine Elevators",
+      metaTitle: "Why ARD is Mandatory in Every Lift | Nushine Elevators",
       metaDescription: "ARD safety in all lifts Chennai. 500+ installs. Call 98848 49091.",
       focusKeyword: "ARD lift",
       canonicalUrl: "",
@@ -69,9 +69,9 @@ const SEED = [
     tags: "Installation, Perungalathur",
     image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "24 hour lift work",
-    author: "Shine Elevators",
+    author: "Nushine Elevators",
     seo: {
-      metaTitle: "24 Hour Lift Completion | Shine Elevators",
+      metaTitle: "24 Hour Lift Completion | Nushine Elevators",
       metaDescription: "24 hour lift work Perungalathur.",
       focusKeyword: "fast installation",
       canonicalUrl: "",
@@ -95,9 +95,9 @@ const SEED = [
     tags: "AMC, Maintenance",
     image: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Lift AMC Chennai",
-    author: "Shine Elevators",
+    author: "Nushine Elevators",
     seo: {
-      metaTitle: "Lift AMC Chennai Trichy | Shine Elevators",
+      metaTitle: "Lift AMC Chennai Trichy | Nushine Elevators",
       metaDescription: "350+ AMC projects. Call 044 2268 1091.",
       focusKeyword: "lift amc",
       canonicalUrl: "",
@@ -285,7 +285,7 @@ export default function BlogManager() {
   };
 
   const seedDemo = async () => {
-    if (!window.confirm("Add 3 Shine Elevators demo blogs to database?")) return;
+    if (!window.confirm("Add 3 Nushine Elevators demo blogs to database?")) return;
 
     try {
       setSeeding(true);
@@ -317,7 +317,7 @@ export default function BlogManager() {
   return (
     <div className="manager-wrap">
       <div className="manager-header">
-        <h1>Blog Manager - Shine Elevators <span>SEO Pro</span></h1>
+        <h1>Blog Manager - Nushine Elevators <span>SEO Pro</span></h1>
         <p>Add / Edit / Delete - reflects instantly in Blog page. 3 demo blogs ready to seed.</p>
 
         <div className="manager-top-btns">

@@ -195,7 +195,7 @@ export default function GalleryManager() {
         description: form.description.trim(),
         location: form.location.trim() || "Chennai",
         category: form.category,
-        imageAlt: form.title.trim() || "Shine Elevators Project",
+        imageAlt: form.title.trim() || "Nushine Elevators Project",
       };
 
       fd.append("data", JSON.stringify(payload));
@@ -411,7 +411,7 @@ export default function GalleryManager() {
       <header className="gm-header">
         <div className="gm-header-content">
           <div>
-            <span className="gm-eyebrow">SHINE ELEVATORS</span>
+            <span className="gm-eyebrow">Nushine Elevators</span>
             <h1>Gallery Manager</h1>
             <p>
               Manage your project images, categories and gallery content.

@@ -113,7 +113,7 @@ export default function Gallery() {
 
   // PAGE SETTINGS
   useEffect(() => {
-    document.title = "Our Project Gallery | Shine Elevators";
+    document.title = "Our Project Gallery | Nushine Elevators";
     window.scrollTo(0, 0);
   }, []);
 
@@ -280,7 +280,7 @@ export default function Gallery() {
         <div className="gallery-container">
           <div className="gh-title">
             <span className="gh-badge">
-              ✦ Shine Elevators • Project Gallery
+              ✦ Nushine Elevators • Project Gallery
             </span>
 
             <h1>
@@ -374,7 +374,7 @@ export default function Gallery() {
             <div className="g-grid">
               {images.map((item, index) => {
                 const categoryName = normalizeCategory(item.category);
-                const title = item.title || "Shine Elevators Project";
+                const title = item.title || "Nushine Elevators Project";
                 const location = item.location || "India";
 
                 return (
@@ -391,7 +391,7 @@ export default function Gallery() {
                         alt={
                           item.imageAlt ||
                           item.title ||
-                          "Shine Elevators project"
+                          "Nushine Elevators project"
                         }
                         loading="lazy"
                         onError={(event) => {
@@ -480,7 +480,7 @@ export default function Gallery() {
 
                 <h3>
                   {images[lightbox.index].title ||
-                    "Shine Elevators Project"}
+                    "Nushine Elevators Project"}
                 </h3>
 
                 <p>

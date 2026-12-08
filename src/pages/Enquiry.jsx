@@ -55,12 +55,12 @@ const reels = [
   GOOGLE REVIEWS (GMB style, text) – copy real reviews from your Google Business Profile.
 */
 const reviews = [
-  { id: 1, name: "Customer Name", meta: "Local Guide · 18 reviews", time: "2 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
-  { id: 2, name: "Customer Name", meta: "12 reviews · 4 photos", time: "3 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
-  { id: 3, name: "Customer Name", meta: "Local Guide · 31 reviews", time: "4 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
-  { id: 4, name: "Customer Name", meta: "6 reviews", time: "5 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
-  { id: 5, name: "Customer Name", meta: "Local Guide · 9 reviews", time: "6 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
-  { id: 6, name: "Customer Name", meta: "3 reviews", time: "7 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Shine Elevators experience." },
+  { id: 1, name: "Customer Name", meta: "Local Guide · 18 reviews", time: "2 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
+  { id: 2, name: "Customer Name", meta: "12 reviews · 4 photos", time: "3 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
+  { id: 3, name: "Customer Name", meta: "Local Guide · 31 reviews", time: "4 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
+  { id: 4, name: "Customer Name", meta: "6 reviews", time: "5 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
+  { id: 5, name: "Customer Name", meta: "Local Guide · 9 reviews", time: "6 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
+  { id: 6, name: "Customer Name", meta: "3 reviews", time: "7 months ago", rating: 5, text: "Replace this with the customer's real Google review text about their Nushine Elevators experience." },
 ];
 
 const serviceOptions = [
@@ -235,7 +235,7 @@ const Enquiry = () => {
   const [imgSrc, setImgSrc] = useState(ENQUIRY_IMAGE);
 
   useEffect(() => {
-    document.title = "Enquiry | Shine Elevators | Elevator Installation, AMC & Lift Solutions";
+    document.title = "Enquiry | Nushine Elevators | Elevator Installation, AMC & Lift Solutions";
     window.scrollTo(0, 0);
   }, []);
 
@@ -333,7 +333,7 @@ const Enquiry = () => {
     }
 
     const lines = [
-      "*New Elevator Enquiry – Shine Elevators*",
+      "*New Elevator Enquiry – Nushine Elevators*",
       "----------------------------------",
       `*Name:* ${formData.fullName.trim()}`,
       `*Mobile:* ${formData.phone.trim()}`,
@@ -350,7 +350,7 @@ const Enquiry = () => {
     const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
     window.open(url, "_blank", "noopener,noreferrer");
     setSubmittedNotice(
-      `Opening WhatsApp with your enquiry for Shine Elevators (${WHATSAPP_DISPLAY}). Please tap Send in WhatsApp to complete it.`
+      `Opening WhatsApp with your enquiry for Nushine Elevators (${WHATSAPP_DISPLAY}). Please tap Send in WhatsApp to complete it.`
     );
   };
 
@@ -427,7 +427,7 @@ const Enquiry = () => {
               <figure className="enq-visual">
                 <img
                   src={imgSrc}
-                  alt="Modern passenger elevator installed by Shine Elevators"
+                  alt="Modern passenger elevator installed by Nushine Elevators"
                   loading="lazy"
                   onError={() => imgSrc !== FALLBACK_IMAGE && setImgSrc(FALLBACK_IMAGE)}
                 />
@@ -532,7 +532,7 @@ const Enquiry = () => {
             <h2 className="enq-section-heading">Hear It Directly From Our Customers</h2>
             <p className="enq-section-lead">
               Short video stories from homes, apartments and commercial buildings
-              that trust Shine Elevators for installation and service.
+              that trust Nushine Elevators for installation and service.
             </p>
           </div>
 
@@ -551,7 +551,7 @@ const Enquiry = () => {
             <div className="enq-gmb-summary">
               <span className="enq-gmb-summary-logo"><GoogleLogo size={36} /></span>
               <div className="enq-gmb-summary-text">
-                <span className="enq-gmb-summary-title">Shine Elevators</span>
+                <span className="enq-gmb-summary-title">Nushine Elevators</span>
                 <span className="enq-gmb-summary-line">
                   <strong>{GMB_RATING}</strong>
                   <Stars count={5} size={18} />

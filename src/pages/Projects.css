@@ -85,7 +85,7 @@
 .pj-page a { text-decoration: none; color: inherit; }
 .pj-page img { display: block; max-width: 100%; }
 
-.pj-container { max-width: 1280px; margin: 0 auto; padding: 0 28px; }
+.pj-container { max-width: 1280px; margin: 0 auto; padding: 70px 28px; }
 
 .pj-progress {
   position: fixed;

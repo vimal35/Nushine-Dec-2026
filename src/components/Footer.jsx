@@ -34,11 +34,6 @@ const locations = [
       "OLD NO. 2/234, NEW NO. 2/528A, Srinivasan Street, Nanmangalam, Chennai – 600129, Tamil Nadu.",
   },
   {
-    title: "Branch Office – Trichy",
-    address:
-      "Door No. 37, 1st Main Road, Kalyanasundaram Nagar, Karumandapam, Trichy – 620001, Tamil Nadu.",
-  },
-  {
     title: "Godown – Chennai",
     address:
       "No. 2/1337, Rose Nagar, Kovilambakkam, Chennai – 600117, Tamil Nadu.",
@@ -779,9 +774,9 @@ const Footer = () => {
               aria-label="Nushine Elevators Pvt Ltd – Home"
               onClick={(event) => handleNavigation(event, "/")}
             >
-              <span className="footer-brand-mark">
+              <span className="">
                 <img
-                  src="/images/nushine-elevators-logo-01.png"
+                  src="/images/nushine-elevators-logo-01-white.png"
                   alt="Nushine Elevators Pvt Ltd – Elegance in Motion"
                   className="footer-brand-logo"
                   width="240"
@@ -803,7 +798,7 @@ const Footer = () => {
             <div className="footer-social">
 
               <a
-                href="https://www.shineelevators.in"
+                href="https://www.nushineelevators.in"
                 className="social-link"
                 aria-label="Nushine Elevators Website"
                 target="_blank"
@@ -998,8 +993,8 @@ const Footer = () => {
 
                 <div className="contact-content">
                   <span className="contact-label">Email Address</span>
-                  <a href="mailto:elevatorshine@gmail.com" className="contact-value contact-link">
-                    elevatorshine@gmail.com
+                  <a href="mailto:admin@nushineelevators.com" className="contact-value contact-link">
+                    admin@nushineelevators.com
                   </a>
                 </div>
               </li>
@@ -1019,12 +1014,12 @@ const Footer = () => {
                 <div className="contact-content">
                   <span className="contact-label">Website</span>
                   <a
-                    href="https://www.shineelevators.in"
+                    href="https://www.nushineelevators.in"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="contact-value contact-link"
                   >
-                    www.shineelevators.in
+                    www.nushineelevators.in
                   </a>
                 </div>
               </li>

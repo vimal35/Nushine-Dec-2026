@@ -2,7 +2,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import "./Projects.css";
-
+import Achievement from "../components/Achievement";
 const API_BASE = (
   import.meta.env.VITE_BACKEND_URL || "http://localhost:5000"
 ).replace(/\/$/, "");
@@ -100,7 +100,7 @@ export default function Projects() {
   }, [items, search]);
 
   useEffect(() => {
-    document.title = "Our Projects | Shine Elevators Chennai & Trichy";
+    document.title = "Our Projects | NuNushine Elevators Chennai & Trichy";
 
     let meta = document.querySelector('meta[name="description"]');
 
@@ -111,7 +111,7 @@ export default function Projects() {
     }
 
     meta.content =
-      "Shine Elevators projects - residential, commercial, hospital, home and industrial lift installations across Tamil Nadu.";
+      "NuNushine Elevators projects - residential, commercial, hospital, home and industrial lift installations across Tamil Nadu.";
 
     window.scrollTo(0, 0);
   }, []);
@@ -275,7 +275,7 @@ export default function Projects() {
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://wa.me/919962215558?text=Hi%20Shine%20Elevators%2C%20need%20project%20quotation."
+                href="https://wa.me/919962216665?text=Hi%20Shine%20Elevators%2C%20need%20project%20quotation."
                 className="pj-btn pj-btn-gold"
               >
                 Get Free Quote →
@@ -472,6 +472,8 @@ export default function Projects() {
         </div>
       </section>
 
+      <Achievement />
+
       {/* WHY CHOOSE US */}
       <section className="pj-why">
         <div className="pj-container pj-why-grid">
@@ -511,14 +513,12 @@ export default function Projects() {
                 className="pj-btn pj-btn-gold"
                 target="_blank"
                 rel="noreferrer"
-                href="https://wa.me/919962215558"
+                href="https://wa.me/919962216665"
               >
                 WhatsApp Us
               </a>
 
-              <Link className="pj-btn pj-btn-dark" to="/contact">
-                Contact
-              </Link>
+             
             </div>
           </div>
         </div>
@@ -597,8 +597,8 @@ export default function Projects() {
                 <a
                   target="_blank"
                   rel="noreferrer"
-                  href={`https://wa.me/919962215558?text=${encodeURIComponent(
-                    `Hi Shine Elevators, interested in: ${currentProject.title} (${currentProject.location})`
+                  href={`https://wa.me/919962216665?text=${encodeURIComponent(
+                    `Hi NuNushine Elevators, interested in: ${currentProject.title} (${currentProject.location})`
                   )}`}
                   className="pj-btn pj-btn-gold"
                 >

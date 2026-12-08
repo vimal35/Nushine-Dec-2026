@@ -16,8 +16,8 @@ const NAV_LINKS = [
 ];
 
 const PHONE = "+919884849091";
-const PHONE_LABEL = "+91 98848 49091";
-const EMAIL = "elevatorshine@gmail.com";
+const PHONE_LABEL = "+91 99622 16665";
+const EMAIL = "admin@nushineelevators.com";
 
 const ICONS = {
   arrow: ["M5 12h14", "M13 6l6 6-6 6"],
@@ -187,7 +187,7 @@ export default function Header() {
           {/* Right side actions */}
           <div className="header-actions">
             <Link to="/enquiry" className="enquiry-btn">
-              <span>Enquiry Now</span>
+              <span>Enquire Now </span>
 
               <span className="enq-icon">
                 <Icon name="arrow" size={14} />
@@ -267,7 +267,7 @@ export default function Header() {
             onClick={() => setMenuOpen(false)}
             tabIndex={menuOpen ? 0 : -1}
           >
-            <span>Enquiry Now</span>
+            <span>Enquire Now </span>
 
             <span className="enq-icon">
               <Icon name="arrow" size={14} />

@@ -96,7 +96,7 @@ export default function ProjectManager() {
   };
 
   useEffect(() => {
-    document.title = "Project Manager | Shine Elevators";
+    document.title = "Project Manager | Nushine Elevators";
     fetchProjects();
 
     return () => {
@@ -335,7 +335,7 @@ export default function ProjectManager() {
             </div>
 
             <div>
-              <span className="pm-overline">SHINE ELEVATORS / ADMIN</span>
+              <span className="pm-overline">Nushine Elevators / ADMIN</span>
               <h1>Project Manager</h1>
               <p>Manage your elevator installation portfolio.</p>
             </div>
@@ -795,7 +795,7 @@ export default function ProjectManager() {
         </section>
 
         <footer className="pm-footer">
-          <span>SHINE ELEVATORS · PROJECT MANAGEMENT</span>
+          <span>Nushine Elevators · PROJECT MANAGEMENT</span>
           <span>Portfolio Administration</span>
         </footer>
       </div>

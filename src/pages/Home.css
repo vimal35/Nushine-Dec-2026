@@ -1,11 +1,9 @@
-
 /* ============================================
-   SHINE ELEVATORS - HOMEPAGE
+   NUSHINE ELEVATORS - HOMEPAGE
    Primary: Navy Blue
    Accent: Sky Blue
    Font: Poppins
 ============================================ */
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 .shine-home {
@@ -16,9 +14,8 @@
   --shine-muted: #718096;
   --shine-light: #F3F7FC;
   --shine-white: #FFFFFF;
-
   width: 100%;
-  overflow: hidden;
+  overflow-x: hidden;
   background: #FFFFFF;
   color: var(--shine-text);
   font-family: 'Poppins', sans-serif;
@@ -37,6 +34,7 @@
 
 .shine-section {
   padding: 105px 0;
+  scroll-margin-top: 110px;
 }
 
 .shine-home img {
@@ -56,15 +54,182 @@
 }
 
 .shine-home button:focus-visible,
-.shine-home a:focus-visible {
+.shine-home a:focus-visible,
+.shine-service-card-clickable:focus-visible {
   outline: 3px solid var(--shine-blue);
   outline-offset: 4px;
 }
 
 /* ============================================
+   TOP BAR & NAVIGATION BAR
+============================================ */
+.shine-site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 950;
+  background: #FFFFFF;
+  box-shadow: 0 6px 28px rgba(3, 29, 64, 0.08);
+}
+
+.shine-topbar {
+  background: var(--shine-dark);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 11.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.shine-topbar-inner {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 6px 0;
+}
+
+.shine-topbar-tagline {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+.shine-topbar-contacts {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: auto;
+}
+
+.shine-topbar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 11.5px;
+  transition: color 0.25s ease;
+}
+
+.shine-topbar-link svg {
+  color: #65C8FF;
+  flex-shrink: 0;
+}
+
+.shine-topbar-link:hover {
+  color: #65C8FF;
+}
+
+.shine-topbar-divider {
+  width: 1px;
+  height: 13px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.shine-main-nav {
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+}
+
+.shine-nav-inner {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.shine-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+}
+
+.shine-brand-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, var(--shine-navy), var(--shine-blue));
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.shine-brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.shine-brand-text strong {
+  color: var(--shine-navy);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.shine-brand-text small {
+  color: var(--shine-blue);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-top: 2px;
+}
+
+.shine-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.shine-nav-links > button:not(.shine-btn) {
+  background: transparent;
+  border: 0;
+  padding: 6px 0;
+  color: var(--shine-navy);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.25s ease;
+}
+
+.shine-nav-links > button:not(.shine-btn):hover {
+  color: var(--shine-blue);
+}
+
+.shine-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.shine-nav-cta {
+  min-height: 42px !important;
+  padding: 0 18px !important;
+  font-size: 12px !important;
+}
+
+.shine-nav-cta-mobile {
+  display: none !important;
+}
+
+.shine-mobile-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #DCE6F2;
+  border-radius: 5px;
+  background: #FFFFFF;
+  color: var(--shine-navy);
+  place-items: center;
+}
+
+/* ============================================
    COMMON ELEMENTS
 ============================================ */
-
 .shine-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -135,9 +300,9 @@
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  gap: 13px;
-  min-height: 54px;
-  padding: 0 25px;
+  gap: 11px;
+  min-height: 50px;
+  padding: 0 24px;
   border-radius: 5px;
   border: 1px solid transparent;
   font-size: 13px;
@@ -160,12 +325,17 @@
 }
 
 .shine-btn-primary:hover {
+  background: var(--shine-navy);
+  color: white;
+}
+
+.shine-hero .shine-btn-primary:hover {
   background: white;
   color: var(--shine-navy);
 }
 
 .shine-btn-outline {
-  border-color: rgba(255,255,255,0.6);
+  border-color: rgba(255, 255, 255, 0.6);
   color: white;
   background: transparent;
 }
@@ -186,17 +356,17 @@
 }
 
 /* ============================================
-   HERO SLIDER
+   HERO SLIDER (SPACIOUS & UNCLUTTERED)
 ============================================ */
-
 .shine-hero {
   position: relative;
   min-height: 670px;
-  height: min(760px, 80vh);
+  height: min(780px, 86vh);
   background: var(--shine-dark);
   display: flex;
   align-items: center;
   isolation: isolate;
+  border: 0;
 }
 
 .shine-hero-slide {
@@ -206,7 +376,7 @@
   background-position: center;
   background-size: cover;
   opacity: 0;
-  transform: scale(1.06);
+  transform: scale(1.05);
   transition:
     opacity 1s ease,
     transform 6s ease;
@@ -224,35 +394,35 @@
   background:
     linear-gradient(
       90deg,
-      rgba(2, 20, 46, 0.96) 0%,
-      rgba(2, 29, 63, 0.88) 45%,
-      rgba(2, 29, 63, 0.48) 100%
+      rgba(2, 20, 46, 0.78) 0%,
+      rgba(2, 29, 63, 0.48) 44%,
+      rgba(2, 29, 63, 0.14) 100%
     ),
     linear-gradient(
       0deg,
-      rgba(0, 14, 34, 0.35),
-      transparent 45%
+      rgba(0, 14, 34, 0.26),
+      transparent 40%
     );
 }
 
 .shine-hero-container {
   position: relative;
   z-index: 2;
-  padding-top: 30px;
-  padding-bottom: 50px;
+  padding-top: 160px;
+  padding-bottom: 72px;
 }
 
 .shine-hero-content {
-  max-width: 760px;
+  max-width: 560px;
+  border-left: 0;
   animation: shineHeroEnter 0.7s ease both;
 }
 
 @keyframes shineHeroEnter {
   from {
     opacity: 0;
-    transform: translateY(22px);
+    transform: translateY(18px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -261,106 +431,34 @@
 
 .shine-hero-eyebrow {
   color: #A6DFFF;
-  margin-bottom: 25px;
+  font-size: 10.5px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
 }
 
 .shine-hero-content h1 {
-  max-width: 760px;
-  font-size: clamp(42px, 6vw, 72px);
+  max-width: 540px;
+  font-size: clamp(28px, 3.4vw, 44px);
   font-weight: 700;
-  line-height: 1.16;
-  letter-spacing: -2.5px;
+  line-height: 1.22;
+  letter-spacing: -1.1px;
   color: white;
-  margin: 0 0 24px;
+  margin: 0 0 18px;
 }
 
 .shine-hero-content > p {
-  max-width: 600px;
-  color: rgba(255,255,255,0.82);
-  font-size: 16px;
-  line-height: 1.9;
+  max-width: 480px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  line-height: 1.85;
   margin: 0;
 }
 
 .shine-hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 15px;
-  margin-top: 36px;
-}
-
-.shine-hero-trust {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  margin-top: 55px;
-}
-
-.shine-trust-icon {
-  width: 46px;
-  height: 46px;
-  display: grid;
-  place-items: center;
-  color: #86D0FF;
-  border: 1px solid rgba(255,255,255,0.25);
-  border-radius: 50%;
-}
-
-.shine-hero-trust strong,
-.shine-hero-trust span {
-  display: block;
-}
-
-.shine-hero-trust strong {
-  font-size: 13px;
-  color: white;
-  margin-bottom: 4px;
-}
-
-.shine-hero-trust span {
-  font-size: 11px;
-  color: rgba(255,255,255,0.65);
-}
-
-.shine-hero-navigation {
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.shine-slide-count {
-  margin-right: 15px;
-  color: white;
-  font-size: 13px;
-}
-
-.shine-slide-count strong {
-  font-size: 23px;
-  font-weight: 600;
-}
-
-.shine-slide-count span {
-  color: rgba(255,255,255,0.5);
-  margin-left: 5px;
-}
-
-.shine-slider-btn {
-  width: 48px;
-  height: 48px;
-  border: 1px solid rgba(255,255,255,0.4);
-  color: white;
-  background: rgba(255,255,255,0.08);
-  display: grid;
-  place-items: center;
-  transition: 0.3s ease;
-}
-
-.shine-slider-btn:hover {
-  background: var(--shine-blue);
-  border-color: var(--shine-blue);
+  gap: 14px;
+  margin-top: 28px;
 }
 
 .shine-hero-bottom {
@@ -368,21 +466,20 @@
   bottom: 0;
   left: 0;
   right: 0;
-  height: 38px;
+  height: 36px;
   padding: 0 max(calc((100% - 1240px) / 2), 30px);
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
-  border-top: 1px solid rgba(255,255,255,0.15);
-  color: rgba(255,255,255,0.55);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  color: rgba(255, 255, 255, 0.6);
   font-size: 9px;
-  letter-spacing: 1.5px;
+  letter-spacing: 1.6px;
 }
 
 /* ============================================
    EXPERIENCE STRIP
 ============================================ */
-
 .shine-stats-strip {
   background: var(--shine-navy);
   padding: 26px 0;
@@ -399,7 +496,7 @@
   justify-content: center;
   gap: 16px;
   padding: 12px 15px;
-  border-right: 1px solid rgba(255,255,255,0.17);
+  border-right: 1px solid rgba(255, 255, 255, 0.17);
 }
 
 .shine-stat-item:last-child {
@@ -424,7 +521,7 @@
 }
 
 .shine-stat-item span {
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
   font-size: 10px;
   margin-top: 4px;
 }
@@ -432,7 +529,6 @@
 /* ============================================
    ABOUT SECTION
 ============================================ */
-
 .shine-about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -469,7 +565,7 @@
   border: 8px solid white;
   border-radius: 5px;
   overflow: hidden;
-  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
 }
 
 .shine-about-experience {
@@ -480,7 +576,7 @@
   padding: 22px 17px;
   background: var(--shine-blue);
   color: white;
-  box-shadow: 0 15px 35px rgba(2,163,253,0.22);
+  box-shadow: 0 15px 35px rgba(2, 163, 253, 0.22);
 }
 
 .shine-about-experience strong {
@@ -515,43 +611,26 @@
 }
 
 .shine-about-content h2 {
-  margin-bottom: 25px;
+  margin-bottom: 24px;
 }
 
 .shine-about-content > p,
 .shine-why-content > p,
 .shine-lifts-content > p,
 .shine-presence-content > p {
-  font-size: 13px;
+  font-size: 13.5px;
   line-height: 2;
   color: var(--shine-muted);
-  margin: 0 0 17px;
+  margin: 0 0 18px;
 }
 
-.shine-about-points {
-  display: grid;
-  gap: 13px;
-  margin: 27px 0 32px;
-}
-
-.shine-about-points span {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--shine-navy);
-}
-
-.shine-about-points svg {
-  width: 18px;
-  color: var(--shine-blue);
+.shine-about-cta {
+  margin-top: 14px;
 }
 
 /* ============================================
-   SERVICES SECTION
+   SERVICES SECTION & CLICKABLE CARDS
 ============================================ */
-
 .shine-services {
   background: #F5F8FC;
 }
@@ -567,12 +646,17 @@
   border-radius: 6px;
   overflow: hidden;
   border: 1px solid #EAF0F7;
-  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.shine-service-card-clickable {
+  cursor: pointer;
 }
 
 .shine-service-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 45px rgba(4,45,99,0.1);
+  border-color: rgba(2, 163, 253, 0.35);
+  box-shadow: 0 20px 45px rgba(4, 45, 99, 0.12);
 }
 
 .shine-service-image {
@@ -601,6 +685,29 @@
   background: var(--shine-navy);
   font-size: 13px;
   font-weight: 700;
+}
+
+.shine-service-hover-pill {
+  position: absolute;
+  right: 15px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  background: rgba(4, 45, 99, 0.92);
+  color: #FFFFFF;
+  font-size: 10.5px;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.shine-service-card:hover .shine-service-hover-pill {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .shine-service-body {
@@ -655,7 +762,7 @@
   transition: transform 0.3s ease;
 }
 
-.shine-service-link:hover svg {
+.shine-service-card:hover .shine-service-link svg {
   transform: translate(4px, -3px);
 }
 
@@ -666,9 +773,259 @@
 }
 
 /* ============================================
+   SERVICE DETAILS POPUP MODAL
+============================================ */
+.shine-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(3, 22, 48, 0.76);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  animation: shineFadeIn 0.25s ease both;
+}
+
+@keyframes shineFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.shine-modal-dialog {
+  position: relative;
+  width: min(880px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 28px 75px rgba(2, 20, 46, 0.42);
+  animation: shineModalUp 0.3s ease both;
+}
+
+@keyframes shineModalUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.shine-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(3, 29, 64, 0.85);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.shine-modal-close:hover {
+  background: var(--shine-blue);
+  transform: rotate(90deg);
+}
+
+.shine-modal-gallery {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 6px;
+  height: 265px;
+  background: var(--shine-dark);
+}
+
+.shine-modal-image-primary,
+.shine-modal-image-secondary {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+
+.shine-modal-badge {
+  position: absolute;
+  left: 20px;
+  bottom: 16px;
+  padding: 6px 13px;
+  border-radius: 4px;
+  background: rgba(4, 45, 99, 0.92);
+  color: #80D2FF;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.shine-modal-body {
+  padding: 32px 34px 34px;
+}
+
+.shine-modal-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.shine-modal-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 7px;
+  background: var(--shine-blue);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.shine-modal-title-row h3 {
+  margin: 0 0 6px;
+  color: var(--shine-navy);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.shine-modal-subtitle {
+  margin: 0;
+  color: var(--shine-blue);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.shine-modal-overview {
+  margin: 0 0 24px;
+  color: var(--shine-text);
+  font-size: 13.5px;
+  line-height: 1.9;
+}
+
+.shine-modal-highlights-box {
+  padding: 22px 24px;
+  border-radius: 7px;
+  background: #F5F8FC;
+  border: 1px solid #E5EEF7;
+  margin-bottom: 22px;
+}
+
+.shine-modal-highlights-box h4 {
+  margin: 0 0 15px;
+  color: var(--shine-navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.shine-modal-highlights-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+}
+
+.shine-modal-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--shine-text);
+}
+
+.shine-modal-highlight-item svg {
+  color: var(--shine-blue);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.shine-modal-meta-strip {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 16px 20px;
+  border-radius: 6px;
+  background: var(--shine-navy);
+  color: #FFFFFF;
+  margin-bottom: 26px;
+}
+
+.shine-modal-meta-strip strong {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #7AD0FF;
+  margin-bottom: 4px;
+}
+
+.shine-modal-meta-strip span {
+  display: block;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+}
+
+.shine-modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 18px;
+  border-top: 1px solid #E8EFF7;
+}
+
+.shine-modal-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.shine-modal-call-btn {
+  border-color: #D5E2F0;
+  color: var(--shine-navy);
+  background: #FFFFFF;
+}
+
+.shine-modal-call-btn:hover {
+  border-color: var(--shine-blue);
+  color: var(--shine-blue);
+}
+
+.shine-modal-Service-switcher {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.shine-modal-nav-link {
+  background: transparent;
+  border: 0;
+  padding: 6px 4px;
+  color: var(--shine-muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.shine-modal-nav-link:hover {
+  color: var(--shine-blue);
+}
+
+/* ============================================
    WHY CHOOSE US
 ============================================ */
-
 .shine-why {
   background: var(--shine-navy);
   color: white;
@@ -690,7 +1047,7 @@
 }
 
 .shine-why-content > p {
-  color: rgba(255,255,255,0.68);
+  color: rgba(255, 255, 255, 0.68);
   margin-bottom: 30px;
 }
 
@@ -718,7 +1075,7 @@
   align-items: center;
   gap: 13px;
   padding: 17px;
-  background: rgba(4,45,99,0.94);
+  background: rgba(4, 45, 99, 0.94);
   color: white;
 }
 
@@ -738,7 +1095,7 @@
 
 .shine-why-image-caption span {
   font-size: 10px;
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .shine-advantages {
@@ -753,13 +1110,13 @@
   align-items: center;
   gap: 13px;
   padding: 17px 13px;
-  border: 1px solid rgba(255,255,255,0.15);
-  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.045);
   transition: background 0.3s ease;
 }
 
 .shine-advantage-item:hover {
-  background: rgba(255,255,255,0.12);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 .shine-advantage-icon {
@@ -768,7 +1125,7 @@
   flex-shrink: 0;
   display: grid;
   place-items: center;
-  background: rgba(2,163,253,0.15);
+  background: rgba(2, 163, 253, 0.15);
   color: #6BCBFF;
 }
 
@@ -799,7 +1156,6 @@
 /* ============================================
    ACHIEVEMENTS
 ============================================ */
-
 .shine-achievements {
   background: white;
 }
@@ -822,7 +1178,7 @@
 .shine-achievement-card:hover {
   border-color: var(--shine-blue);
   transform: translateY(-7px);
-  box-shadow: 0 15px 35px rgba(4,45,99,0.08);
+  box-shadow: 0 15px 35px rgba(4, 45, 99, 0.08);
 }
 
 .shine-achievement-icon {
@@ -854,7 +1210,6 @@
 /* ============================================
    LIFT SOLUTIONS
 ============================================ */
-
 .shine-lifts {
   background: #F5F8FC;
 }
@@ -933,11 +1288,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    0deg,
-    rgba(2,22,49,0.92),
-    transparent 60%
-  );
+  background: linear-gradient(0deg, rgba(2, 22, 49, 0.92), transparent 60%);
 }
 
 .shine-lifts-visual-overlay {
@@ -979,7 +1330,6 @@
 /* ============================================
    PRESENCE SECTION
 ============================================ */
-
 .shine-presence {
   background: var(--shine-navy);
 }
@@ -1000,7 +1350,7 @@
 }
 
 .shine-presence-content > p {
-  color: rgba(255,255,255,0.7);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .shine-location-list {
@@ -1015,7 +1365,7 @@
   align-items: center;
   gap: 8px;
   padding: 11px 15px;
-  border: 1px solid rgba(255,255,255,0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   color: white;
   font-size: 11px;
 }
@@ -1075,7 +1425,6 @@
 /* ============================================
    FINAL CTA
 ============================================ */
-
 .shine-cta {
   padding-top: 90px;
   padding-bottom: 100px;
@@ -1089,13 +1438,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background:
-    linear-gradient(
-      105deg,
-      #042D63 0%,
-      #064582 65%,
-      #0876B8 100%
-    );
+  background: linear-gradient(105deg, #042D63 0%, #064582 65%, #0876B8 100%);
 }
 
 .shine-cta-content {
@@ -1110,12 +1453,12 @@
 }
 
 .shine-cta-content h2 span {
-  color: #75D0FF;
+  color: var(--shine-blue);
 }
 
 .shine-cta-content p {
   max-width: 630px;
-  color: rgba(255,255,255,0.76);
+  color: rgba(255, 255, 255, 0.76);
   font-size: 13px;
   line-height: 1.9;
 }
@@ -1127,25 +1470,28 @@
   margin-top: 30px;
 }
 
-.shine-btn-white {
-  background: white;
-  color: var(--shine-navy);
+.shine-cta .shine-btn-white {
+  background: #FFFFFF;
+  color: var(--shine-blue) !important;
+  border-color: #FFFFFF;
 }
 
-.shine-btn-white:hover {
-  background: var(--shine-blue);
-  color: white;
+.shine-cta .shine-btn-white:hover {
+  background: var(--shine-navy);
+  color: #FFFFFF !important;
+  border-color: var(--shine-navy);
 }
 
-.shine-btn-cta-outline {
-  border-color: rgba(255,255,255,0.55);
-  color: white;
+.shine-cta .shine-btn-cta-outline {
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #FFFFFF;
   background: transparent;
 }
 
-.shine-btn-cta-outline:hover {
-  background: white;
-  color: var(--shine-navy);
+.shine-cta .shine-btn-cta-outline:hover {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  color: var(--shine-blue) !important;
 }
 
 .shine-cta-icon {
@@ -1153,12 +1499,12 @@
   right: 65px;
   top: 50%;
   transform: translateY(-50%);
-  color: rgba(255,255,255,0.14);
+  color: rgba(255, 255, 255, 0.14);
 }
 
 .shine-cta-decoration {
   position: absolute;
-  border: 1px solid rgba(255,255,255,0.09);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 50%;
 }
 
@@ -1179,7 +1525,6 @@
 /* ============================================
    FLOATING VIDEO REEL
 ============================================ */
-
 .shine-video-reel {
   position: fixed;
   z-index: 999;
@@ -1187,10 +1532,10 @@
   bottom: 24px;
   width: 190px;
   background: #031D40;
-  border: 1px solid rgba(255,255,255,0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 9px;
   overflow: hidden;
-  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
   animation: shineReelEnter 0.6s ease both;
 }
 
@@ -1199,7 +1544,6 @@
     opacity: 0;
     transform: translateY(30px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -1221,7 +1565,7 @@
   gap: 7px;
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 0.8px;
 }
 
 .shine-reel-live {
@@ -1238,7 +1582,7 @@
   display: grid;
   place-items: center;
   color: white;
-  background: rgba(255,255,255,0.12);
+  background: rgba(255, 255, 255, 0.12);
   border: 0;
   border-radius: 50%;
   transition: 0.3s ease;
@@ -1273,15 +1617,30 @@
 /* ============================================
    RESPONSIVE - TABLETS
 ============================================ */
-
 @media (max-width: 1024px) {
-
   .shine-container {
     width: calc(100% - 50px);
   }
 
   .shine-section {
     padding: 80px 0;
+  }
+
+  .shine-topbar-tagline {
+    display: none;
+  }
+
+  .shine-topbar-contacts {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .shine-nav-links {
+    gap: 16px;
+  }
+
+  .shine-nav-links > button:not(.shine-btn) {
+    font-size: 12px;
   }
 
   .shine-about-grid {
@@ -1332,9 +1691,7 @@
 /* ============================================
    RESPONSIVE - MOBILE
 ============================================ */
-
 @media (max-width: 768px) {
-
   .shine-container {
     width: calc(100% - 36px);
   }
@@ -1343,17 +1700,74 @@
     padding: 65px 0;
   }
 
+  .shine-topbar-contacts {
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .shine-topbar-link {
+    font-size: 10.5px;
+  }
+
+  .shine-topbar-divider {
+    display: none;
+  }
+
+  .shine-nav-inner {
+    min-height: 62px;
+  }
+
+  .shine-nav-cta {
+    display: none !important;
+  }
+
+  .shine-mobile-toggle {
+    display: grid;
+  }
+
+  .shine-nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #FFFFFF;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    padding: 16px 20px 22px;
+    border-top: 1px solid #E8EFF7;
+    box-shadow: 0 18px 36px rgba(3, 29, 64, 0.14);
+    display: none;
+  }
+
+  .shine-nav-links.open {
+    display: flex;
+  }
+
+  .shine-nav-links > button:not(.shine-btn) {
+    text-align: left;
+    padding: 10px 4px;
+    font-size: 13px;
+    border-bottom: 1px solid #F1F5FA;
+  }
+
+  .shine-nav-cta-mobile {
+    display: inline-flex !important;
+    margin-top: 10px;
+    width: 100%;
+  }
+
   .shine-hero {
-    height: 680px;
-    min-height: 620px;
-    max-height: 760px;
+    height: auto;
+    min-height: 590px;
+    max-height: none;
   }
 
   .shine-hero-overlay {
     background: linear-gradient(
       90deg,
-      rgba(2,20,46,0.94),
-      rgba(2,29,63,0.72)
+      rgba(2, 20, 46, 0.84),
+      rgba(2, 29, 63, 0.45)
     );
   }
 
@@ -1362,48 +1776,35 @@
   }
 
   .shine-hero-content h1 {
-    font-size: clamp(37px, 9vw, 53px);
-    letter-spacing: -1.7px;
+    font-size: clamp(26px, 7.2vw, 36px);
+    letter-spacing: -0.9px;
   }
 
   .shine-hero-content > p {
     font-size: 13px;
-    line-height: 1.9;
+    line-height: 1.8;
   }
 
   .shine-hero-eyebrow {
     font-size: 9px;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.4px;
   }
 
   .shine-hero-actions {
     gap: 10px;
+    margin-top: 24px;
   }
 
   .shine-btn {
-    min-height: 48px;
-    padding: 0 16px;
-    font-size: 11px;
-  }
-
-  .shine-hero-trust {
-    margin-top: 35px;
-  }
-
-  .shine-hero-navigation {
-    right: 0;
-    bottom: -5px;
-  }
-
-  .shine-slider-btn {
-    width: 42px;
-    height: 42px;
+    min-height: 46px;
+    padding: 0 18px;
+    font-size: 11.5px;
   }
 
   .shine-hero-bottom {
     padding: 0 18px;
-    font-size: 7px;
-    letter-spacing: 0.8px;
+    font-size: 7.5px;
+    letter-spacing: 1px;
   }
 
   .shine-stats-grid {
@@ -1418,7 +1819,7 @@
   }
 
   .shine-stat-item:nth-child(odd) {
-    border-right: 1px solid rgba(255,255,255,0.15);
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
   }
 
   .shine-stat-item > svg {
@@ -1444,7 +1845,7 @@
   .shine-lifts-content h2,
   .shine-presence-content h2,
   .shine-cta-content h2 {
-    font-size: 32px;
+    font-size: 30px;
     letter-spacing: -1px;
   }
 
@@ -1494,7 +1895,7 @@
   .shine-why-content > p,
   .shine-lifts-content > p,
   .shine-presence-content > p {
-    font-size: 12px;
+    font-size: 12.5px;
   }
 
   .shine-services-grid {
@@ -1508,6 +1909,51 @@
 
   .shine-service-body p {
     min-height: auto;
+  }
+
+  /* Modal Mobile */
+  .shine-modal-backdrop {
+    padding: 14px;
+  }
+
+  .shine-modal-gallery {
+    grid-template-columns: 1fr;
+    height: 210px;
+  }
+
+  .shine-modal-image-secondary {
+    display: none;
+  }
+
+  .shine-modal-body {
+    padding: 22px 20px 24px;
+  }
+
+  .shine-modal-title-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .shine-modal-title-row h3 {
+    font-size: 20px;
+  }
+
+  .shine-modal-highlights-grid,
+  .shine-modal-meta-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .shine-modal-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .shine-modal-cta-group {
+    flex-direction: column;
+  }
+
+  .shine-modal-Service-switcher {
+    justify-content: space-between;
   }
 
   .shine-why-grid {
@@ -1651,20 +2097,23 @@
 /* ============================================
    SMALL MOBILE
 ============================================ */
-
 @media (max-width: 420px) {
-
   .shine-container {
     width: calc(100% - 30px);
   }
 
+  .shine-topbar-contacts {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+  }
+
   .shine-hero {
-    min-height: 650px;
-    height: 680px;
+    min-height: 570px;
   }
 
   .shine-hero-content h1 {
-    font-size: 36px;
+    font-size: 26px;
   }
 
   .shine-hero-actions {
@@ -1677,7 +2126,7 @@
   }
 
   .shine-hero-bottom {
-    font-size: 6px;
+    font-size: 6.5px;
   }
 
   .shine-stat-item {
@@ -1697,7 +2146,7 @@
   .shine-why-content h2,
   .shine-lifts-content h2,
   .shine-presence-content h2 {
-    font-size: 29px;
+    font-size: 28px;
   }
 
   .shine-lift-types {
@@ -1712,9 +2161,7 @@
 /* ============================================
    ACCESSIBILITY - REDUCED MOTION
 ============================================ */
-
 @media (prefers-reduced-motion: reduce) {
-
   .shine-home *,
   .shine-home *::before,
   .shine-home *::after {

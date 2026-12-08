@@ -5,21 +5,7 @@ import "./Services.css";
 
 /* ================= DATA ================= */
 
-const FEATURED = {
-  tag: "Featured Achievement",
-  title: "24-Hour Basic Lift Mechanical Work Completion",
-  location: "Gandhimathi Constructions, Perungalathur",
-  category: "Elevator Mechanical Installation",
-  image: "images/services-3.jpg",
-  desc: "Shine Elevators successfully completed the mechanical work for a basic elevator within 24 hours at Gandhimathi Constructions, Perungalathur. This milestone reflects our team's technical capabilities, efficient project coordination and commitment to timely execution.",
-  highlights: [
-    "Mechanical work completed within 24 hours",
-    "Professional technical team coordination",
-    "Efficient project execution",
-    "Quality-focused installation approach",
-    "Commitment to safety and precision",
-  ],
-};
+
 
 const PROJECTS = [
   {
@@ -229,11 +215,10 @@ const LIFT_TYPES = [
   { k: "hydraulic", name: "Hydraulic Lifts", desc: "Smooth heavy load" },
   { k: "dumb", name: "Dumb Waiter", desc: "Food & files" },
   { k: "industrial", name: "Industrial Lifts", desc: "Factory duty" },
-  { k: "vacuum", name: "Vacuum Lifts", desc: "No pit, air-drive" },
+  { k: "mrl", name: "MRL Lifts", desc: "Space-saving, machine-room-free" },
   { k: "goods", name: "Goods Lifts", desc: "Up to 5 Ton" },
-  { k: "car", name: "Car / Parking Lifts", desc: "Auto parking" },
+  { k: "car", name: "Car / Parking Lifts", desc: "Automated car parking" },
 ];
-
 /* ================= SERVICE PROCESS ================= */
 
 const STEPS = [
@@ -268,7 +253,7 @@ export default function Services() {
   const touchX = useRef(0);
 
   useEffect(() => {
-    document.title = "Our Elevator Services | Shine Elevators Chennai & Trichy";
+    document.title = "Our Elevator Services | Nushine Elevators Chennai & Trichy";
     window.scrollTo(0, 0);
   }, []);
 
@@ -379,7 +364,7 @@ export default function Services() {
             </p>
 
             <p className="sv-desc rv">
-              At Shine Elevators, we provide comprehensive elevator solutions
+              At Nushine Elevators, we provide comprehensive elevator solutions
               for residential, commercial, healthcare and industrial buildings.
               From new lift installation and assembly to annual maintenance,
               modernization and customized elevator solutions, our experienced
@@ -388,9 +373,7 @@ export default function Services() {
             </p>
 
             <div className="sv-hero-actions rv">
-              <a href="#featured" className="sv-btn sv-btn-dark">
-                Explore Our Services ↓
-              </a>
+              
 
               <a href="#portfolio" className="sv-btn sv-btn-gold">
                 View Service Solutions →
@@ -421,7 +404,7 @@ export default function Services() {
             <div className="sv-hero-main-img">
               <img
                 src="images/services-1.jpg"
-                alt="Shine Elevators residential elevator solutions"
+                alt="Nushine Elevators residential elevator solutions"
                 loading="eager"
               />
 
@@ -469,94 +452,7 @@ export default function Services() {
 
       {/* FEATURED SERVICE ACHIEVEMENT */}
 
-      <section id="featured" className="sv-featured">
-        <div className="sv-container sv-feat-grid">
-
-          <div className="sv-feat-img rv">
-            <img
-              src={FEATURED.image}
-              alt={FEATURED.title}
-              loading="lazy"
-            />
-
-            <span className="sv-24badge">
-              <strong>24</strong>
-              <small>HOURS<br />COMPLETED</small>
-            </span>
-
-            <span className="sv-feat-cat">
-              {FEATURED.category}
-            </span>
-          </div>
-
-          <div className="sv-feat-body">
-
-            <span className="sv-eyebrow rv">
-              {FEATURED.tag}
-            </span>
-
-            <h2 className="sv-h2 rv">
-              {FEATURED.title}
-            </h2>
-
-            <p className="sv-loc rv">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
-                <circle cx="12" cy="10" r="3" />
-              </svg>
-
-              {FEATURED.location}
-            </p>
-
-            <span className="sv-line rv" />
-
-            <p className="sv-text rv">
-              {FEATURED.desc}
-            </p>
-
-            <ul className="sv-checks">
-              {FEATURED.highlights.map((h, i) => (
-                <li
-                  key={h}
-                  className="rv"
-                  style={{ transitionDelay: `${i * 70}ms` }}
-                >
-                  <span className="sv-tick">✓</span>
-                  {h}
-                </li>
-              ))}
-            </ul>
-
-            <div className="sv-feat-btns rv">
-              <a
-                target="_blank"
-                rel="noreferrer"
-                href="https://wa.me/919962215558?text=Hi%20Shine%20Elevators%2C%20I%20am%20interested%20in%20your%20elevator%20services."
-                className="sv-btn sv-btn-gold"
-              >
-                Enquire About Our Services
-              </a>
-
-              <a
-                href="tel:+919884849091"
-                className="sv-btn sv-btn-outline"
-              >
-                Call 98848 49091
-              </a>
-            </div>
-
-          </div>
-        </div>
-      </section>
+     
 
       {/* SERVICE PORTFOLIO */}
 
@@ -732,15 +628,13 @@ export default function Services() {
               <a
                 target="_blank"
                 rel="noreferrer"
-                href="https://wa.me/919962215558"
+                href="https://wa.me/919962216665"
                 className="sv-btn sv-btn-gold"
               >
                 WhatsApp Us
               </a>
 
-              <Link to="/contact" className="sv-btn sv-btn-light">
-                Contact Page
-              </Link>
+             
             </div>
 
           </div>
@@ -858,8 +752,8 @@ export default function Services() {
                 <a
                   target="_blank"
                   rel="noreferrer"
-                  href={`https://wa.me/919962215558?text=${encodeURIComponent(
-                    "Hi Shine Elevators, I am interested in: " + cur.title
+                  href={`https://wa.me/919962216665?text=${encodeURIComponent(
+                    "Hi Nushine Elevators, I am interested in: " + cur.title
                   )}`}
                   className="sv-btn sv-btn-gold"
                 >
